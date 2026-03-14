@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CALCULATOR</title>
+    <link rel="stylesheet" href="calstyle.css">
+    <link rel="stylesheet" href="bootstrap.min.css">
+</head>
+
+<body>
+    <div class="row" id="back">
+        <div class="col" id="front">
+            <center>
+                <h2 style="color:white">CALCULATOR</h2><br>
+
+                <label for="Finput" class="form-label" style="color:red">First Input:</label>
+                <div class="d-grid gap-1 col-6 mx-auto">
+                    <input type="text" class="form-control" id="Finput" placeholder="Number1">
+                </div><br><br>
+
+                <label for="Sinput" class="form-label2" style="color:red">Second Input:</label>
+                <div class="d-grid gap-1 col-6 mx-auto">
+                    <input type="text" class="form-control" id="Sinput" placeholder="Number2">
+                </div>
+                <br><br>
+
+                <label for="result" class="form-label3" style="color:red">Result:</label>
+                <div class="d-grid gap-1 col-6 mx-auto">
+                    <input type="text" class="form-control display-result" id="R" readonly>
+                </div><br><br>
+                <button type="button" class="key--operator" id="add">+</button>
+                <button type="button" class="key--operator" id="subtract">-</button>
+                <button type="button" class="key--operator" id="divide">/</button>
+                <button type="button" class="key--operator" id="multiply">*</button>
+                <button type="button" class="key--equal" id="equals">=</button>
+            </center>
+        </div>
+    </div>
+
+
+    <script src="calculator.js"></script>
+</body>
+
+</html>
